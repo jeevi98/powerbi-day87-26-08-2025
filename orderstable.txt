@@ -1,0 +1,12 @@
+OrderID,Store,Date,Product,Quantity,UnitPrice,TotalAmount,PaymentMethod
+1001,Store A,2025-01-05,Laptop,2,$1200,2400,Credit Card
+1002,Store B,05/01/2025, mobile ,3,800.0,2400,Cash
+1003,Store A,Jan 5, 2025,Headphones,5,150,750,Credit Card
+1004,Store C,2025/01/06,LAPTOP,1,1,500,1500,UPI
+1005,Store B,2025-01-07,Tablet,NaN,300,NaN,Credit Card
+1006,Store A,07-01-2025,  Mobile,2,850,1700,NaN
+1007,Store B,2025.01.08,Headphones,4,$150,600,Cash
+1008,Store C,8th Jan 2025,Laptop,NaN,1200,NaN,UPI
+1008,Store C,8th Jan 2025,Laptop,NaN,1200,NaN,UPI   <-- duplicate row
+1009,Store A,2025-01-09,Tablet,3,300,900,Credit Card
+1010,Store B,09-01-2025,HeadPhones,2,  150 ,300,Debit Card

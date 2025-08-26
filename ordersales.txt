@@ -1,0 +1,11 @@
+OrderID,FullName,StoreLocation,Region,ProductCategory,SalesAmount,Discount,Jan,Feb,Mar,Apr
+4001,John Smith,Chennai,South,TVs,$1,200,10%,1000,1200,1100,900
+4002,Mary Johnson,Bangalore,South,Televisions,1500,5%,800,950,1000,1050
+4003,David Kim,Delhi,North,Laptop,2,000,15%,1300,1400,1350,1250
+4004,Sarah Lee,Mumbai,West,Mobile Phones,1800,7.5%,900,950,1000,1100
+4005,Alex Green,Kolkata,East,Mobiles,$1,600,12%,700,800,850,900
+4006,Emily Davis,Chennai,South,Headphones,750,2%,500,550,600,650
+4007,Michael Brown,Delhi,North,Television,1,400,10%,1000,1050,1100,1150
+4008,Linda White,Bangalore,South,TVs,1250,8%,950,1000,1050,1100
+4009,Robert Taylor,Mumbai,West,Tablets,$900,5%,400,450,500,550
+4010,Daniel Harris,Kolkata,East,Headphone,800,6%,600,650,700,750

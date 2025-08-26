@@ -1,0 +1,11 @@
+OrderID,CustomerName,ProductName,Quantity,UnitPrice,SalesAmount,PaymentMethod
+2001,John Smith,Laptop,2,1200,2400,Credit Card
+2002,,Mobile,3,800,2400,Cash
+2003,Mary Johnson,,5,150,,Credit Card
+2004,Alex Green,Tablet,2,300,600,UPI
+2005,,Headphones,4,150,600,Cash
+2006,Sarah Lee,Laptop,1,1200,1200,Credit Card
+2007,David Kim,,2,850,,Debit Card
+2008,Emily Davis,Mobile,NaN,850,,UPI
+2009,,Tablet,3,300,900,Credit Card
+2010,Michael Brown,,2,150,,Cash
